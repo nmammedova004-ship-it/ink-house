@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ink.House</title>
+  <link rel="stylesheet" href="main.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+  <header class="header">
+    <div class="logo">
+      <h1>Ink.House</h1>
+    </div>
+    <nav class="nav">
+      <a href="#">Репродукции</a>
+      <a href="#">Новинки</a>
+      <a href="#">О нас</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-image">
+        <img src="images/qolub.png" alt="Акварель с изображением голубя">
+      </div>
+      <div class="hero-text">
+        <h1>Реплики картин<br> от <span>Ink.House</span></h1>
+        <p>Высокое качество отрисовки на плотной бумаге или льняном холсте. Редкие произведения, доступные цены.</p>
+        <a href="#" class="btn">Продукция</a>
+      </div>
+    </section>
+
+    <section class="filters">
+      <button data-country="all" class="active">Все</button>
+      <button data-country="france">Франция</button>
+      <button data-country="germany">Германия</button>
+      <button data-country="england">Англия</button>
+    </section>
+
+    <section class="products">
+      <div class="product-card" data-country="france">
+        <img src="images/oxotaamura.jpg" alt="Дикая индейка">
+        <h3>Охота Амура</h3>
+        <p class="author">Михаил Зичи</p>
+        <p class="medium">Холст, масло (1849)</p>
+        <p class="price">14 500 руб</p>
+        <button class="add-to-cart">В корзину</button>
+      </div>
+
+      <div class="product-card" data-country="england">
+        <img src="images/damassobackoy.jpg" alt="Чёрный плащ">
+        <h3>Дама с собачкой</h3>
+        <p class="author">Алексей Соколов</p>
+        <p class="medium">Дерево, масло (1902)</p>
+        <p class="price">16 800 руб</p>
+        <button class="add-to-cart">В корзину</button>
+      </div>
+
+      <div class="product-card" data-country="france">
+        <img src="images/procedura.jpg" alt="Женщина, шьющая в саду">
+        <h3>Процедура</h3>
+        <p class="author">Цветная литография</p>
+        <p class="medium">1890 год</p>
+        <p class="price">20 000 руб</p>
+        <button class="add-to-cart">В корзину</button>
+      </div>
+
+      <div class="product-card" data-country="germany">
+        <img src="images/roza.jpg" alt="Женщина с веером">
+        <h3>Роза</h3>
+        <p class="author">Иван Дудин</p>
+        <p class="medium">Акварель, бумага (1911)</p>
+        <p class="price">12 000 руб</p>
+        <button class="add-to-cart">В корзину</button>
+      </div>
+
+      <div class="product-card" data-country="england">
+        <img src="images/pticyatrapeza.jpg" alt="Чёрный водорез">
+        <h3>Птичья трапеза</h3>
+        <p class="author">Гравюра на дереве</p>
+        <p class="medium">1855 год</p>
+        <p class="price">22 000 руб</p>
+        <button class="add-to-cart">В корзину</button>
+      </div>
+
+      <div class="product-card" data-country="germany">
+        <img src="images/peyzajsriboy.jpg" alt="Рыбная магия">
+        <h3>Пейзаж с рыбой</h3>
+        <p class="author">Цветная литография</p>
+        <p class="medium">1914 год</p>
+        <p class="price">18 000 руб</p>
+        <button class="add-to-cart">В корзину</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; 2025 Ink.House. Все права защищены.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
